@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Ahmed, an IT student and full-stack developer: projects, tech skills and contact details."
+    />
+    <meta property="og:title" content="Ahmed - Full-stack Developer & IT Student" />
+    <meta
+      property="og:description"
+      content="Portfolio of Ahmed, an IT student and full-stack developer: projects, tech skills and contact details."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Ahmed - Full-stack Developer & IT Student</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Ahmed, back to top">
+          ahmed<span>.</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">// hello, world</p>
+          <h1 id="hero-title">Hi, I'm Ahmed<span>.</span></h1>
+          <p class="hero-text">
+            Full-stack developer and IT student building practical, thoughtful
+            experiences for the web.
+          </p>
+          <div class="button-row">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-outline" href="mailto:ahmed@example.com">
+              Get in touch
+            </a>
+          </div>
+        </div>
+
+        <div class="code-card" aria-hidden="true">
+          <div class="window-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <p><span class="muted">const</span> ahmed = {</p>
+          <p class="indent">role: <span class="accent">"full-stack developer"</span>,</p>
+          <p class="indent">studies: <span class="accent">"IT"</span>,</p>
+          <p class="indent">learns: <span class="accent">"by building"</span>,</p>
+          <p>};</p>
+        </div>
+      </section>
+
+      <section id="about" class="section container" aria-labelledby="about-title">
+        <p class="eyebrow">01 / about</p>
+        <div class="about-grid">
+          <div>
+            <h2 id="about-title">About me</h2>
+            <p>
+              I'm an IT student focused on full-stack development. I enjoy turning
+              ideas into reliable products, from clean interfaces to well-structured
+              APIs and databases.
+            </p>
+            <p>
+              My approach is simple: learn by building, keep the code understandable,
+              and improve every project through feedback and testing.
+            </p>
+          </div>
+
+          <div class="skills-grid" aria-label="Technical skills">
+            <article class="skill-card">
+              <h3>Frontend</h3>
+              <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Backend</h3>
+              <ul>
+                <li>Node.js</li>
+                <li>REST APIs</li>
+                <li>Express</li>
+                <li>SQL</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Tools</h3>
+              <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Docker</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Currently learning</h3>
+              <ul>
+                <li>TypeScript</li>
+                <li>Testing</li>
+                <li>Accessibility</li>
+                <li>Cloud basics</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-title">
+        <p class="eyebrow">02 / projects</p>
+        <h2 id="projects-title">Selected projects</h2>
+        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+        <noscript>
+          <p class="noscript-message">
+            JavaScript is required to display the project cards.
+          </p>
+        </noscript>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <p class="eyebrow">03 / contact</p>
+          <h2 id="contact-title">Let's build something together.</h2>
+          <p>
+            Open to internships, student projects and a good conversation about code.
+          </p>
+          <div class="button-row">
+            <a class="button button-primary" href="mailto:ahmed@example.com">
+              Email Ahmed
+            </a>
+            <a
+              class="button button-outline"
+              href="https://github.com/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="current-year"></span> Ahmed</p>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
